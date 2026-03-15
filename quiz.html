@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Quiz</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h2>Quiz</h2>
+
+<p>Which app supports UPI payments?</p>
+
+<button onclick="answer(true)">PhonePe</button>
+
+<button onclick="answer(false)">Calculator</button>
+
+<button onclick="answer(false)">Camera</button>
+
+<p id="result"></p>
+
+<script>
+
+function answer(correct){
+
+if(correct){
+
+result.innerText="Correct!"
+
+let score=localStorage.getItem("score")||0
+
+score++
+
+localStorage.setItem("score",score)
+
+}
+
+else{
+
+result.innerText="Wrong answer"
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>

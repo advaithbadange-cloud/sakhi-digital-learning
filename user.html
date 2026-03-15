@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>User Details</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h2>Enter Your Details</h2>
+
+<input id="name" placeholder="Enter Name">
+
+<br><br>
+
+<input id="phone" placeholder="Enter Phone Number">
+
+<br><br>
+
+<button onclick="saveUser()">Continue</button>
+
+<script>
+
+function saveUser(){
+
+let name=document.getElementById("name").value
+
+let phone=document.getElementById("phone").value
+
+if(name==""||phone==""){
+
+alert("Enter name and phone")
+
+return
+
+}
+
+let user={
+
+name:name,
+
+phone:phone
+
+}
+
+localStorage.setItem("sakhiUser",JSON.stringify(user))
+
+window.location="index.html"
+
+}
+
+</script>
+
+</body>
+
+</html>

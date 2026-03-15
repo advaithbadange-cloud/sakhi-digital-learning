@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Lesson</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h2 id="title"></h2>
+
+<p id="lessonText"></p>
+
+<audio controls id="audioPlayer">
+<source id="audioSource" src="" type="audio/mpeg">
+</audio>
+
+<br><br>
+
+<button onclick="complete()">Mark Completed</button>
+
+<script>
+
+let language = localStorage.getItem("language")
+
+let title = document.getElementById("title")
+let lessonText = document.getElementById("lessonText")
+
+if(language == "te"){
+
+title.innerText = "డిజిటల్ చెల్లింపుల పరిచయం"
+
+lessonText.innerText =
+"డిజిటల్ చెల్లింపులు మొబైల్ యాప్‌ల ద్వారా డబ్బు పంపడానికి లేదా స్వీకరించడానికి ఉపయోగపడతాయి. ఉదాహరణకు PhonePe, Google Pay, Paytm వంటి యాప్‌లు."
+
+}
+
+else{
+
+title.innerText = "Introduction to Digital Payments"
+
+lessonText.innerText =
+"Digital payments allow customers to send or receive money using mobile apps like PhonePe, Google Pay, and Paytm."
+
+}
+
+function complete(){
+
+let progress = JSON.parse(localStorage.getItem("progress") || "[]")
+
+progress.push("lesson1")
+
+localStorage.setItem("progress", JSON.stringify(progress))
+
+alert("Lesson Completed")
+
+}
+
+</script>
+
+</body>
+
+</html>

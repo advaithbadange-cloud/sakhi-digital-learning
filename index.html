@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Sakhi Digital Learning</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>Sakhi Digital Learning</h1>
+
+<div id="languageSelect">
+
+<h3>Select Language / భాష ఎంచుకోండి</h3>
+
+<button onclick="setLanguage('en')">English</button>
+<button onclick="setLanguage('te')">తెలుగు</button>
+
+</div>
+
+<div id="home" style="display:none">
+
+<h2 id="welcome"></h2>
+
+<div class="module" onclick="openLesson(1)" id="module1">
+📱 Digital Payments
+</div>
+
+<div class="module" onclick="openLesson(2)" id="module2">
+💳 Understanding UPI
+</div>
+
+<div class="module" onclick="openLesson(3)" id="module3">
+🔳 QR Code Payments
+</div>
+
+<br>
+
+<button onclick="goQuiz()" id="quizBtn">Quiz</button>
+
+<button onclick="goProgress()" id="progressBtn">Progress</button>
+
+<button onclick="goAssistant()" id="assistantBtn">Ask Sakhi</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Progress</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h2>Your Progress</h2>
+
+<p id="lessons"></p>
+
+<p id="score"></p>
+
+<script>
+
+let progress=JSON.parse(localStorage.getItem("progress")||"[]")
+
+let score=localStorage.getItem("score")||0
+
+lessons.innerText="Lessons Completed: "+progress.length
+
+score.innerText="Quiz Score: "+score
+
+</script>
+
+</body>
+
+</html>

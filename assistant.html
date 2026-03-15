@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Ask Sakhi</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h2>Ask Sakhi</h2>
+
+<button onclick="startVoice()">🎤 Ask Question</button>
+
+<p id="output"></p>
+
+<script>
+
+function startVoice(){
+
+const recognition=new webkitSpeechRecognition()
+
+recognition.lang="en-IN"
+
+recognition.start()
+
+recognition.onresult=function(event){
+
+let text=event.results[0][0].transcript
+
+if(text.includes("upi")){
+
+output.innerText="Open PhonePe or Google Pay and show your QR code."
+
+}
+
+else{
+
+output.innerText="Please ask about digital payments."
+
+}
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>
